@@ -1,0 +1,170 @@
+{
+  "num_tasks": 7,
+  "correct_actions": 7,
+  "correct_targets": 5,
+  "task_results": [
+    {
+      "template": "login",
+      "instruction": "Sign Inボタンをクリックしてログインして",
+      "expected": {
+        "action": "click",
+        "target": "Sign In"
+      },
+      "actual": {
+        "action": "click",
+        "target": "Sign In",
+        "x": 150,
+        "y": 217
+      },
+      "action_correct": true,
+      "target_correct": true,
+      "latency": {
+        "detection": 9.5367431640625e-07,
+        "ocr": 3.814697265625e-06,
+        "action": 0.0003829002380371094,
+        "total": 0.0003876686096191406
+      }
+    },
+    {
+      "template": "login",
+      "instruction": "キャンセルボタンを押して",
+      "expected": {
+        "action": "click",
+        "target": "Cancel"
+      },
+      "actual": {
+        "action": "click",
+        "target": "Sign In",
+        "x": 150,
+        "y": 217
+      },
+      "action_correct": true,
+      "target_correct": false,
+      "latency": {
+        "detection": 9.5367431640625e-07,
+        "ocr": 3.0994415283203125e-06,
+        "action": 0.00026798248291015625,
+        "total": 0.0002720355987548828
+      }
+    },
+    {
+      "template": "search",
+      "instruction": "検索ボタンをクリック",
+      "expected": {
+        "action": "click",
+        "target": "Go"
+      },
+      "actual": {
+        "action": "click",
+        "target": "Go",
+        "x": 320,
+        "y": 67
+      },
+      "action_correct": true,
+      "target_correct": true,
+      "latency": {
+        "detection": 9.5367431640625e-07,
+        "ocr": 5.9604644775390625e-06,
+        "action": 2.574920654296875e-05,
+        "total": 3.266334533691406e-05
+      }
+    },
+    {
+      "template": "dialog",
+      "instruction": "OKを押して確認",
+      "expected": {
+        "action": "click",
+        "target": "OK"
+      },
+      "actual": {
+        "action": "click",
+        "target": "OK",
+        "x": 130,
+        "y": 200
+      },
+      "action_correct": true,
+      "target_correct": true,
+      "latency": {
+        "detection": 9.5367431640625e-07,
+        "ocr": 2.86102294921875e-06,
+        "action": 1.8835067749023438e-05,
+        "total": 2.2649765014648438e-05
+      }
+    },
+    {
+      "template": "dialog",
+      "instruction": "キャンセルして戻る",
+      "expected": {
+        "action": "click",
+        "target": "Cancel"
+      },
+      "actual": {
+        "action": "click",
+        "target": "OK",
+        "x": 130,
+        "y": 200
+      },
+      "action_correct": true,
+      "target_correct": false,
+      "latency": {
+        "detection": 0.0,
+        "ocr": 4.0531158447265625e-06,
+        "action": 1.8835067749023438e-05,
+        "total": 2.288818359375e-05
+      }
+    },
+    {
+      "template": "form",
+      "instruction": "フォームを送信",
+      "expected": {
+        "action": "click",
+        "target": "Submit"
+      },
+      "actual": {
+        "action": "click",
+        "target": "Submit",
+        "x": 200,
+        "y": 257
+      },
+      "action_correct": true,
+      "target_correct": true,
+      "latency": {
+        "detection": 1.1920928955078125e-06,
+        "ocr": 3.814697265625e-06,
+        "action": 2.4080276489257812e-05,
+        "total": 2.9087066650390625e-05
+      }
+    },
+    {
+      "template": "menu",
+      "instruction": "Option Aを選択",
+      "expected": {
+        "action": "click",
+        "target": "Option A"
+      },
+      "actual": {
+        "action": "click",
+        "target": "Option A",
+        "x": 200,
+        "y": 90
+      },
+      "action_correct": true,
+      "target_correct": true,
+      "latency": {
+        "detection": 9.5367431640625e-07,
+        "ocr": 4.291534423828125e-06,
+        "action": 2.5987625122070312e-05,
+        "total": 3.123283386230469e-05
+      }
+    }
+  ],
+  "avg_latency": {
+    "detection": 8.514949253627233e-07,
+    "ocr": 3.984996250697545e-06,
+    "action": 0.00010919570922851562,
+    "total": 0.00011403220040457589
+  },
+  "action_accuracy": 1.0,
+  "target_accuracy": 0.7142857142857143,
+  "e2e_accuracy": 0.7142857142857143
+}
